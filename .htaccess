@@ -1,0 +1,5 @@
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+# Menambahkan /$1 setelah index.php akan memaksa PHP membaca rute ke dalam PATH_INFO
+RewriteRule ^(.*)$ index.php/$1 [L]
